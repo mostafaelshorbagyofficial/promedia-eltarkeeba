@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#101B2B">
+  <meta name="description" content="التركيبة | THE FORMULA — مقترح برنامج رقمي معرفي طبي أصلي مقدم من برو ميديا إلى منصة الجزيرة 360.">
+  <title>التركيبة | THE FORMULA — مقترح مقدم إلى منصة الجزيرة 360 | ProMedia</title>
+
+  <!-- Google Fonts: Premium High-Clarity Arabic (Cairo, IBM Plex Sans Arabic) & English (Outfit, Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets (Relative paths for GitHub Pages subpath compatibility) -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">تجاوز إلى المحتوى الرئيسي</a>
+
+  <!-- FIXED TOP NAVIGATION -->
+  <header class="top-nav" role="banner">
+    <div class="top-nav-inner">
+      <a href="#sec-00" class="nav-brand" aria-label="THE FORMULA">
+        <span class="nav-logo-pill">
+          <img src="assets/branding/promedia-logo.jpg" alt="ProMedia">
+        </span>
+        <span class="nav-brand-text">
+          <span class="nav-title" data-i18n="navTitle">التركيبة | THE FORMULA</span>
+          <span class="nav-subtitle" data-i18n="navSubtitle">مقترح رسمي مقدم إلى منصة الجزيرة 360</span>
+        </span>
+      </a>
+
+      <nav class="nav-controls" aria-label="Presentation Navigation">
+        <div class="nav-counter" aria-live="polite">
+          <span class="nav-counter-current" id="nav-current-num">00</span>
+          <span>/</span>
+          <span>16</span>
+        </div>
+
+        <button type="button" class="nav-btn desktop-only" id="btn-prev-section" aria-label="Previous Section">
+          <span aria-hidden="true">↑</span>
+          <span data-i18n="prevBtn">السابق</span>
+        </button>
+
+        <button type="button" class="nav-btn desktop-only" id="btn-next-section" aria-label="Next Section">
+          <span data-i18n="nextBtn">التالي</span>
+          <span aria-hidden="true">↓</span>
+        </button>
+
+        <button type="button" class="nav-btn nav-btn-icon desktop-only" id="btn-fullscreen" aria-label="Fullscreen" title="Fullscreen">
+          <span aria-hidden="true">⛶</span>
+        </button>
+
+        <button type="button" class="nav-btn nav-btn-lang" id="btn-lang-toggle" aria-label="Switch Language">
+          <span data-i18n="langSwitch">EN</span>
+        </button>
+
+        <button type="button" class="nav-btn nav-btn-icon mobile-only" id="btn-mobile-menu" aria-label="Section Index" aria-expanded="false" aria-controls="mobile-drawer">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Interactive Progress Bar -->
+    <div class="progress-track" id="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Presentation Progress">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </header>
+
+  <!-- SIDE SECTION NAVIGATION DOTS (Populated by navigation.js) -->
+  <aside class="section-dots" id="section-dots" aria-label="Section Quick Jump"></aside>
+
+  <!-- MOBILE DRAWER NAVIGATION -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <strong data-i18n="menuLabel">فهرس الأقسام</strong>
+      <button type="button" class="nav-btn" id="btn-close-drawer" data-i18n="closeLabel">إغلاق</button>
+    </div>
+    <ul class="mobile-drawer-list" id="mobile-drawer-list"></ul>
+  </div>
+
+  <!-- MAIN PRESENTATION FLOW (17 SECTIONS: 00–16) -->
+  <main id="main-content">
+
+    <!-- ====================================================================
+         SECTION 00: CINEMATIC OPENING
+         ==================================================================== -->
+    <section id="sec-00" class="proposal-section hero-section" data-section-index="0">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <img src="assets/studio/studio-story-wall.jpg" alt="" class="hero-bg-img">
+        <div class="hero-bg-overlay"></div>
+        <!-- Architectural Orbital Rings SVG -->
+        <svg class="hero-rings" viewBox="0 0 600 600" fill="none">
+          <circle cx="300" cy="300" r="280" stroke="#C8A56B" stroke-width="1" stroke-dasharray="8 8"/>
+          <circle cx="300" cy="300" r="210" stroke="#75D6E8" stroke-width="1"/>
+          <circle cx="300" cy="300" r="135" stroke="#FF755F" stroke-width="1.2" stroke-dasharray="4 10"/>
+          <line x1="20" y1="300" x2="580" y2="300" stroke="#F6F4EF" stroke-opacity="0.2"/>
+          <line x1="300" y1="20" x2="300" y2="580" stroke="#F6F4EF" stroke-opacity="0.2"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero-content reveal is-visible">
+          <div class="hero-proposal-meta">
+            <div class="hero-logo-card">
+              <img src="assets/branding/promedia-logo.jpg" alt="ProMedia Official Logo">
+            </div>
+            <div class="hero-pitch-route">
+              <span data-i18n="s00RouteFrom">برو ميديا للإنتاج والتسويق</span>
+              <span class="hero-pitch-arrow" aria-hidden="true">⟶</span>
+              <span data-i18n="s00RouteTo">منصة الجزيرة 360</span>
+            </div>
+            <div class="hero-logo-card hero-logo-aj360">
+              <img src="assets/branding/aljazeera360-logo.webp" alt="Al Jazeera 360 Official Logo">
+            </div>
+          </div>
+
+          <div class="hero-titles">
+            <p class="hero-eyebrow" data-i18n="s00Eyebrow">مقترح برنامج تلفزيوني أصلي • الموسم الأول</p>
+            <h1 class="hero-main-title">
+              <span data-i18n="s00Title">التركيبة</span>
+              <span class="hero-dual-title" data-i18n="s00DualTitle">THE FORMULA</span>
+            </h1>
+          </div>
+
+          <p class="hero-tagline" data-i18n="s00Tagline">كل حاجة وراها حكاية… وكل حكاية ليها تركيبة.</p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn-primary" id="btn-start-presentation" data-i18n="s00StartBtn">ابدأ العرض التقديمي</button>
+            <a href="#sec-04" class="btn-secondary" data-i18n="s00ExploreLabBtn">استكشف معمل التركيبة</a>
+          </div>
+
+          <p class="hero-disclaimer">
+            <span class="hero-disclaimer-dot" aria-hidden="true"></span>
+            <span data-i18n="s00Disclaimer">مقترح رقمي معرفي طبي أصلي مقدم من برو ميديا للنظر والدراسة من قِبل إدارة منصة الجزيرة 360.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 01: PROJECT INTRODUCTION
+         ==================================================================== -->
+    <section id="sec-01" class="proposal-section section-dark" data-section-index="1">
+      <div class="container">
+        <div class="split-grid">
+          <div class="col-7 reveal">
+            <div class="section-header" style="margin-bottom: 1.5rem;">
+              <div class="section-kicker">
+                <span class="section-kicker-num">01</span>
+                <span data-i18n="s01Kicker">تقديم المشروع</span>
+              </div>
+              <h2 class="section-title" data-i18n="s01Title">عالم سينمائي للاكتشاف يبدأ من تفاصيل حياتنا اليومية</h2>
+              <p class="section-lead" data-i18n="s01Lead"></p>
+            </div>
+          </div>
+
+          <div class="col-5 reveal reveal-delay-1">
+            <div class="arch-frame">
+              <span class="badge badge-coral" style="margin-bottom: 0.9rem;">PRO MEDIA → AL JAZEERA 360</span>
+              <h3 style="font-family: var(--font-display); font-size: 1.4rem; margin-bottom: 0.75rem;" data-i18n="s01CardTitle"></h3>
+              <p style="color: var(--text-primary); font-size: 1.05rem; font-weight: 600; line-height: 1.8;" data-i18n="s01CardBody"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pillars-grid reveal reveal-delay-2" id="s01-pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 02: THE BIG IDEA
+         ==================================================================== -->
+    <section id="sec-02" class="proposal-section section-charcoal" data-section-index="2">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">02</span>
+            <span data-i18n="s02Kicker">الفكرة الكبرى</span>
+          </div>
+          <h2 class="section-title" data-i18n="s02Title"></h2>
+          <p class="section-lead" data-i18n="s02Lead"></p>
+        </div>
+
+        <div class="formula-equation reveal reveal-delay-1" id="s02-equation-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 03: THE PRESENTER — DR. AHMED EL SHAFEI
+         ==================================================================== -->
+    <section id="sec-03" class="proposal-section section-dark" data-section-index="3">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">03</span>
+            <span data-i18n="s03Kicker">مقدّم البرنامج</span>
+          </div>
+          <h2 class="section-title" data-i18n="s03Title">د. أحمد الشافعي</h2>
+          <p class="section-lead" data-i18n="s03Lead"></p>
+        </div>
+
+        <div class="presenter-showcase">
+          <div class="presenter-visual-col reveal">
+            <figure class="presenter-portrait-main media-frame" data-lightbox-src="assets/presenter/dr-ahmed-studio-mic.jpg" data-lightbox-caption-key="s03PortraitRole">
+              <img src="assets/presenter/dr-ahmed-studio-mic.jpg" alt="د. أحمد الشافعي — Dr. Ahmed El Shafei" loading="lazy">
+              <span class="media-zoom-hint" data-i18n="zoomHint">تكبير الصورة</span>
+              <figcaption class="presenter-portrait-caption">
+                <strong data-i18n="s03Title">د. أحمد الشافعي</strong>
+                <span data-i18n="s03PortraitRole"></span>
+              </figcaption>
+            </figure>
+
+            <div class="presenter-thumbs">
+              <div class="presenter-thumb-card">
+                <div class="media-frame" data-lightbox-src="assets/presenter/dr-ahmed-studio-mic.jpg" data-lightbox-caption-key="s03Thumb1">
+                  <img src="assets/presenter/dr-ahmed-studio-mic.jpg" alt="Dr. Ahmed El Shafei Studio Reference" loading="lazy">
+                </div>
+                <p class="presenter-thumb-label" data-i18n="s03Thumb1"></p>
+              </div>
+              <div class="presenter-thumb-card">
+                <div class="media-frame" data-lightbox-src="assets/presenter/dr-ahmed-editorial.jpg" data-lightbox-caption-key="s03Thumb2">
+                  <img src="assets/presenter/dr-ahmed-editorial.jpg" alt="Dr. Ahmed El Shafei Editorial Styling Reference" loading="lazy">
+                </div>
+                <p class="presenter-thumb-label" data-i18n="s03Thumb2"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="presenter-info-col reveal reveal-delay-1">
+            <div class="presenter-metrics-row" id="s03-metrics-row"></div>
+            <p class="presenter-note" data-i18n="s03Note"></p>
+            <div class="presenter-cards-grid" id="s03-cards-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 04: THE FORMULA LAB (STUDIO ARCHITECTURE)
+         ==================================================================== -->
+    <section id="sec-04" class="proposal-section section-gradient-lab" data-section-index="4">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">04</span>
+            <span data-i18n="s04Kicker">معمل التركيبة</span>
+          </div>
+          <h2 class="section-title" data-i18n="s04Title"></h2>
+          <p class="section-lead" data-i18n="s04Lead"></p>
+        </div>
+
+        <!-- Studio Wide Hero Banner -->
+        <div class="studio-hero-banner media-frame reveal" data-lightbox-src="assets/studio/studio-story-wall.jpg" data-lightbox-caption-key="s04HeroLabel">
+          <img src="assets/studio/studio-story-wall.jpg" alt="The Digital Medical Formula Lab Studio" loading="lazy">
+          <span class="media-zoom-hint" data-i18n="zoomHint">تكبير الصورة</span>
+          <div class="studio-hero-overlay">
+            <div>
+              <strong style="font-family: var(--font-display); font-size: clamp(1.1rem, 2vw, 1.55rem); display: block;" data-i18n="s04HeroLabel"></strong>
+              <span style="font-size: 0.88rem; color: var(--accent-cyan);" data-i18n="s04HeroSub"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 5-Zone Switcher -->
+        <div class="studio-tabs reveal" id="studio-zone-tabs" role="tablist" aria-label="Studio Zones"></div>
+        <div class="studio-zone-stage reveal" id="studio-zone-stage" role="tabpanel"></div>
+
+        <!-- Complete 9 Studio Deliverables Portfolio (No Camera/Production Plans) -->
+        <h3 class="studio-boards-heading reveal">
+          <span class="badge badge-brass">9 / 9</span>
+          <span data-i18n="s04PortfolioTitle"></span>
+        </h3>
+        <div class="studio-boards-grid reveal" id="studio-deliverables-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 05: EPISODE STORY STRUCTURE
+         ==================================================================== -->
+    <section id="sec-05" class="proposal-section section-charcoal" data-section-index="5">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">05</span>
+            <span data-i18n="s05Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s05Title"></h2>
+          <p class="section-lead" data-i18n="s05Lead"></p>
+        </div>
+
+        <div class="timeline-flow reveal" id="s05-timeline-flow"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 06: RECURRING PROGRAM SEGMENTS
+         ==================================================================== -->
+    <section id="sec-06" class="proposal-section section-dark" data-section-index="6">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">06</span>
+            <span data-i18n="s06Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s06Title"></h2>
+          <p class="section-lead" data-i18n="s06Lead"></p>
+        </div>
+
+        <div class="segments-grid reveal" id="s06-segments-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 07: FIRST SEASON — TWELVE EPISODES
+         ==================================================================== -->
+    <section id="sec-07" class="proposal-section section-obsidian" data-section-index="7">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">07</span>
+            <span data-i18n="s07Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s07Title"></h2>
+          <p class="section-lead" data-i18n="s07Lead"></p>
+        </div>
+
+        <!-- Clickable 12-Episode Index -->
+        <div class="episodes-index-bar reveal" id="episodes-index-bar" role="tablist" aria-label="Season One Episodes"></div>
+
+        <!-- Featured Episode Spotlight -->
+        <article class="episode-spotlight reveal" id="episode-spotlight" aria-live="polite"></article>
+
+        <!-- Scientific Visual Disclaimer -->
+        <p class="presenter-note reveal" data-i18n="s07Disclaimer" style="margin-bottom: 2.5rem;"></p>
+
+        <!-- Complete 12-Episode Visual Atlas -->
+        <h3 class="studio-boards-heading reveal">
+          <span class="badge badge-coral">12 / 12</span>
+          <span data-i18n="s07AtlasHeading"></span>
+        </h3>
+        <div class="episodes-atlas-grid reveal" id="episodes-atlas-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 08: VISUAL IDENTITY AND DIRECTION
+         ==================================================================== -->
+    <section id="sec-08" class="proposal-section section-dark" data-section-index="8">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">08</span>
+            <span data-i18n="s08Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s08Title"></h2>
+          <p class="section-lead" data-i18n="s08Lead"></p>
+        </div>
+
+        <div class="studio-hero-banner media-frame reveal" data-lightbox-src="assets/graphics/medical-science-3d.jpg" data-lightbox-caption-key="s08VisualCaption" style="margin-bottom: 2.25rem;">
+          <img src="assets/graphics/medical-science-3d.jpg" alt="Inside The Body 3D Medical Visualization" loading="lazy">
+          <span class="media-zoom-hint" data-i18n="zoomHint">تكبير التصور البصري</span>
+          <div class="studio-hero-overlay">
+            <strong style="font-family: var(--font-display); font-size: clamp(1rem, 1.8vw, 1.35rem);" data-i18n="s08VisualCaption"></strong>
+          </div>
+        </div>
+
+        <div class="palette-grid reveal" id="s08-palette-grid"></div>
+        <div class="identity-pillars reveal" id="s08-pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 09: TARGET AUDIENCE
+         ==================================================================== -->
+    <section id="sec-09" class="proposal-section section-charcoal" data-section-index="9">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">09</span>
+            <span data-i18n="s09Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s09Title"></h2>
+          <p class="section-lead" data-i18n="s09Lead"></p>
+        </div>
+
+        <div class="cards-grid-3 reveal" id="s09-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 10: DIGITAL EXTENSION
+         ==================================================================== -->
+    <section id="sec-10" class="proposal-section section-dark" data-section-index="10">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">10</span>
+            <span data-i18n="s10Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s10Title"></h2>
+          <p class="section-lead" data-i18n="s10Lead"></p>
+        </div>
+
+        <div class="studio-hero-banner media-frame reveal" data-lightbox-src="assets/graphics/digital-extension-reels.jpg" data-lightbox-caption-key="s10VisualCaption" style="margin-bottom: 2.25rem;">
+          <img src="assets/graphics/digital-extension-reels.jpg" alt="Digital Extension Reels Shorts TikTok Visual Concept" loading="lazy">
+          <span class="media-zoom-hint" data-i18n="zoomHint">تكبير التصور البصري</span>
+          <div class="studio-hero-overlay">
+            <strong style="font-family: var(--font-display); font-size: clamp(1rem, 1.8vw, 1.35rem);" data-i18n="s10VisualCaption"></strong>
+          </div>
+        </div>
+
+        <div class="cards-grid-3 reveal" id="s10-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 11: EDITORIAL RESPONSIBILITY
+         ==================================================================== -->
+    <section id="sec-11" class="proposal-section section-charcoal" data-section-index="11">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">11</span>
+            <span data-i18n="s11Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s11Title"></h2>
+          <p class="section-lead" data-i18n="s11Lead"></p>
+        </div>
+
+        <div class="checklist-box reveal" id="s11-checklist"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 12: PRODUCTION CONCEPT
+         ==================================================================== -->
+    <section id="sec-12" class="proposal-section section-dark" data-section-index="12">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">12</span>
+            <span data-i18n="s12Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s12Title"></h2>
+          <p class="section-lead" data-i18n="s12Lead"></p>
+        </div>
+
+        <div class="arch-frame reveal" style="margin-bottom: 2rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem;">
+          <div style="display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap;">
+            <div class="statement-logo">
+              <img src="assets/branding/promedia-logo.jpg" alt="ProMedia Official Logo" loading="lazy">
+            </div>
+            <div class="statement-logo statement-logo-aj360">
+              <img src="assets/branding/aljazeera360-logo.webp" alt="Al Jazeera 360 Official Logo" loading="lazy">
+            </div>
+            <div>
+              <strong style="font-family: var(--font-display); font-size: 1.25rem; display: block;" data-i18n="s15SigTitle"></strong>
+              <span style="color: var(--accent-cyan); font-size: 0.9rem;" data-i18n="s00RouteTo"></span>
+            </div>
+          </div>
+          <span class="badge badge-coral">PRO MEDIA • PROMO &amp; DIGITAL</span>
+        </div>
+
+        <div class="cards-grid-2 reveal" id="s12-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 13: WHY THE FORMULA?
+         ==================================================================== -->
+    <section id="sec-13" class="proposal-section section-charcoal" data-section-index="13">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">13</span>
+            <span data-i18n="s13Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s13Title"></h2>
+          <p class="section-lead" data-i18n="s13Lead"></p>
+        </div>
+
+        <div class="cards-grid-3 reveal" id="s13-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 14: WHY AL JAZEERA 360?
+         ==================================================================== -->
+    <section id="sec-14" class="proposal-section section-dark" data-section-index="14">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-kicker">
+            <span class="section-kicker-num">14</span>
+            <span data-i18n="s14Kicker"></span>
+          </div>
+          <h2 class="section-title" data-i18n="s14Title"></h2>
+          <p class="section-lead" data-i18n="s14Lead"></p>
+        </div>
+
+        <div class="cards-grid-3 reveal" id="s14-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 15: PROMEDIA CLOSING STATEMENT (Directly Visible Card)
+         ==================================================================== -->
+    <section id="sec-15" class="proposal-section section-gradient-lab" data-section-index="15">
+      <div class="container">
+        <div class="statement-card reveal">
+          <div class="statement-header">
+            <div>
+              <div class="section-kicker" style="margin-bottom: 0.45rem;">
+                <span class="section-kicker-num">15</span>
+                <span data-i18n="s15Kicker"></span>
+              </div>
+              <h2 style="font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 800;" data-i18n="s15Title"></h2>
+            </div>
+            <div class="statement-logo">
+              <img src="assets/branding/promedia-logo.jpg" alt="ProMedia Official Logo" loading="lazy">
+            </div>
+            <div class="statement-logo statement-logo-aj360">
+              <img src="assets/branding/aljazeera360-logo.webp" alt="Al Jazeera 360 Official Logo" loading="lazy">
+            </div>
+          </div>
+
+          <div class="statement-body" id="s15-paragraphs"></div>
+
+          <div class="statement-signature">
+            <div>
+              <strong data-i18n="s15SigTitle"></strong>
+              <span data-i18n="s15SigSub"></span>
+            </div>
+            <span class="badge badge-brass" data-i18n="s15Badge"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 16: FINAL CINEMATIC CLOSING
+         ==================================================================== -->
+    <section id="sec-16" class="proposal-section closing-section" data-section-index="16">
+      <div class="container">
+        <div class="closing-inner reveal">
+          <div class="closing-logos-pair">
+            <div class="closing-logo">
+              <img src="assets/branding/promedia-logo.jpg" alt="ProMedia" loading="lazy">
+            </div>
+            <span class="closing-logo-divider" aria-hidden="true"></span>
+            <div class="closing-logo closing-logo-aj360">
+              <img src="assets/branding/aljazeera360-logo.webp" alt="Al Jazeera 360" loading="lazy">
+            </div>
+          </div>
+          <h2 class="closing-title">
+            <span data-i18n="s16Title"></span>
+            <span style="display: block; font-size: 0.48em; color: var(--accent-brass); margin-top: 0.25rem;" data-i18n="s16Sub"></span>
+          </h2>
+          <p class="closing-tagline" data-i18n="s16Tagline"></p>
+          <p class="closing-note" data-i18n="s16Note"></p>
+          <a href="#sec-00" class="btn-primary" data-i18n="s16BackTop"></a>
+
+          <footer class="closing-footer-meta">
+            <p data-i18n="s16Footer"></p>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ACCESSIBLE IMAGE LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript Modules (Zero Build Pipeline) -->
+  <script src="js/data.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

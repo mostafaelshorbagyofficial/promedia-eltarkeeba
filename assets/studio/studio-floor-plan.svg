@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="The Formula Lab Architectural Floor Plan">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="100%" stop-color="#132136"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#75D6E8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#75D6E8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coralGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF755F" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FF755F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#75D6E8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas & Architectural Blueprint Grid -->
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+
+  <!-- Outer Architectural Border Frame -->
+  <rect x="48" y="48" width="1504" height="804" rx="18" fill="none" stroke="#C8A56B" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="64" y="64" width="1472" height="772" rx="12" fill="none" stroke="#75D6E8" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Header Bar -->
+  <text x="100" y="114" fill="#75D6E8" font-family="Outfit, sans-serif" font-size="16" font-weight="700" letter-spacing="4">ARCHITECTURAL SPATIAL LAYOUT // 18m × 12m STUDIO FOOTPRINT</text>
+  <text x="1500" y="114" fill="#C8A56B" font-family="Outfit, sans-serif" font-size="15" font-weight="600" text-anchor="end" letter-spacing="2">THE FORMULA LAB — PLAN 01</text>
+  <line x1="100" y1="132" x2="1500" y2="132" stroke="#F6F4EF" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Ambient Zone Glows -->
+  <circle cx="800" cy="490" r="240" fill="url(#cyanGlow)"/>
+  <circle cx="330" cy="540" r="180" fill="url(#coralGlow)"/>
+  <circle cx="1270" cy="540" r="180" fill="url(#coralGlow)"/>
+
+  <!-- Studio Outer Acoustic Walls -->
+  <path d="M 140 210 L 1460 210 L 1460 760 L 140 760 Z" fill="#101B2B" fill-opacity="0.72" stroke="#8C9BA9" stroke-width="3"/>
+  <path d="M 152 222 L 1448 222 L 1448 748 L 152 748 Z" fill="none" stroke="#C8A56B" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="8 6"/>
+
+  <!-- ZONE C: THE STORY WALL (Curved Top Feature Wall) -->
+  <path d="M 350 285 Q 800 220 1250 285" fill="none" stroke="#75D6E8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 350 298 Q 800 235 1250 298" fill="none" stroke="#C8A56B" stroke-width="2" stroke-dasharray="10 6"/>
+  <rect x="655" y="170" width="290" height="44" rx="22" fill="#0A111B" stroke="#75D6E8" stroke-width="1.5"/>
+  <text x="800" y="198" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.5">ZONE C · THE STORY WALL</text>
+
+  <!-- ZONE A: THE CASE DESK (Left Wing) -->
+  <rect x="210" y="425" width="240" height="215" rx="16" fill="#171C25" stroke="#FF755F" stroke-opacity="0.65" stroke-width="1.5"/>
+  <!-- Walnut Curved Desk -->
+  <path d="M 255 520 Q 330 470 405 520 L 395 562 Q 330 520 265 562 Z" fill="#5C3D28" stroke="#C8A56B" stroke-width="2"/>
+  <circle cx="330" cy="585" r="22" fill="#101B2B" stroke="#FF755F" stroke-width="2"/>
+  <text x="330" y="460" fill="#FF755F" font-family="Outfit, sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing="1.5">ZONE A</text>
+  <text x="330" y="625" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="15" font-weight="700" text-anchor="middle">THE CASE DESK</text>
+
+  <!-- ZONE B: THE DISSECTION TABLE (Central Hero Island) -->
+  <rect x="605" y="410" width="390" height="230" rx="20" fill="#171C25" stroke="#75D6E8" stroke-width="2"/>
+  <!-- Basalt Investigation Island -->
+  <rect x="665" y="465" width="270" height="115" rx="10" fill="#1E2837" stroke="#C8A56B" stroke-width="2.5"/>
+  <rect x="690" y="485" width="220" height="75" rx="6" fill="#0F2032" stroke="#75D6E8" stroke-opacity="0.7" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <!-- Overhead Ring Rig Projection -->
+  <ellipse cx="800" cy="522" rx="155" ry="75" fill="none" stroke="#75D6E8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="800" y="442" fill="#75D6E8" font-family="Outfit, sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing="1.5">ZONE B · CENTRAL AXIS</text>
+  <text x="800" y="622" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="15" font-weight="700" text-anchor="middle">THE DISSECTION TABLE</text>
+
+  <!-- ZONE D: THE CONFRONTATION SPACE (Right Wing Lounge) -->
+  <rect x="1150" y="425" width="240" height="215" rx="16" fill="#171C25" stroke="#C8A56B" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="1270" cy="530" r="68" fill="#101B2B" stroke="#C8A56B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Coffee Table + 2 Sculptural Chairs -->
+  <circle cx="1270" cy="530" r="22" fill="#1E2837" stroke="#C8A56B" stroke-width="1.8"/>
+  <rect x="1205" y="505" width="28" height="50" rx="8" fill="#A6553E" stroke="#F6F4EF" stroke-opacity="0.35"/>
+  <rect x="1307" y="505" width="28" height="50" rx="8" fill="#2F3A4B" stroke="#F6F4EF" stroke-opacity="0.35"/>
+  <text x="1270" y="460" fill="#C8A56B" font-family="Outfit, sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing="1.5">ZONE D</text>
+  <text x="1270" y="625" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="15" font-weight="700" text-anchor="middle">CONFRONTATION SPACE</text>
+
+  <!-- Circulation Flow Arrows Between Zones -->
+  <path d="M 465 525 L 590 525" stroke="#75D6E8" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M 1010 525 L 1135 525" stroke="#75D6E8" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M 800 398 L 800 315" stroke="#FF755F" stroke-width="2" stroke-dasharray="6 5"/>
+
+  <!-- Specimen Vitrines (Side Acoustic Walls) -->
+  <rect x="165" y="310" width="22" height="100" rx="4" fill="#FF755F" fill-opacity="0.35" stroke="#FF755F"/>
+  <rect x="1413" y="310" width="22" height="100" rx="4" fill="#FF755F" fill-opacity="0.35" stroke="#FF755F"/>
+
+  <!-- Control & Production Walkway -->
+  <rect x="460" y="685" width="680" height="44" rx="10" fill="#0A111B" stroke="#8C9BA9" stroke-opacity="0.5"/>
+  <text x="800" y="713" fill="#8C9BA9" font-family="Outfit, sans-serif" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="2">CAMERA DOLLY TRACK &amp; CONTINUOUS 180° MOVEMENT CORRIDOR</text>
+
+  <!-- Legend Footer -->
+  <g transform="translate(100, 792)">
+    <circle cx="10" cy="10" r="6" fill="#FF755F"/>
+    <text x="26" y="15" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="13">Opening &amp; Editorial Focal</text>
+    <circle cx="230" cy="10" r="6" fill="#75D6E8"/>
+    <text x="246" y="15" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="13">Investigation &amp; Story Axis</text>
+    <circle cx="460" cy="10" r="6" fill="#C8A56B"/>
+    <text x="476" y="15" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="13">Walnut / Brass Architectural Framing</text>
+    <text x="1400" y="15" fill="#8C9BA9" font-family="Outfit, sans-serif" font-size="13" text-anchor="end">SCALE 1:100 · ILLUSTRATIVE CONCEPT</text>
+  </g>
+</svg>

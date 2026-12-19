@@ -1,0 +1,66 @@
+/* ==========================================================================
+   THE FORMULA | التركيبة — Subtle Cinematic Motion & Scroll Reveals
+   Respects prefers-reduced-motion
+   ========================================================================== */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+
+@keyframes slowOrbit {
+  from { transform: translateY(-50%) rotate(0deg); }
+  to   { transform: translateY(-50%) rotate(360deg); }
+}
+
+.hero-rings {
+  animation: slowOrbit 90s linear infinite;
+}
+
+@keyframes subtlePulse {
+  0%, 100% { opacity: 0.75; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.18); }
+}
+
+.hero-disclaimer-dot {
+  animation: subtlePulse 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero-rings,
+  .hero-disclaimer-dot {
+    animation: none;
+  }
+
+  .media-frame img,
+  .pillar-card,
+  .studio-board-card,
+  .ep-atlas-card,
+  .segment-card,
+  .info-card,
+  .btn-primary,
+  .btn-secondary {
+    transition: none;
+  }
+}

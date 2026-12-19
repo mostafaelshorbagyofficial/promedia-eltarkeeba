@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="The Formula Cohesive Studio Identity Board">
+  <defs>
+    <linearGradient id="idBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A111B"/>
+      <stop offset="55%" stop-color="#101B2B"/>
+      <stop offset="100%" stop-color="#171C25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#idBg)"/>
+  <rect x="48" y="48" width="1504" height="804" rx="18" fill="none" stroke="#C8A56B" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <text x="100" y="114" fill="#75D6E8" font-family="Outfit, sans-serif" font-size="16" font-weight="700" letter-spacing="4">COHESIVE STUDIO &amp; BROADCAST IDENTITY BOARD</text>
+  <text x="1500" y="114" fill="#FF755F" font-family="Outfit, sans-serif" font-size="15" font-weight="700" text-anchor="end" letter-spacing="2">PRO MEDIA → AL JAZEERA 360</text>
+  <line x1="100" y1="132" x2="1500" y2="132" stroke="#F6F4EF" stroke-opacity="0.12"/>
+
+  <!-- Left Panel: Program Emblem & Geometric Signature -->
+  <g transform="translate(100, 175)">
+    <rect width="650" height="620" rx="18" fill="#0D1624" stroke="#75D6E8" stroke-opacity="0.3"/>
+    <!-- Interlocking Architectural Circles -->
+    <circle cx="325" cy="245" r="135" fill="none" stroke="#C8A56B" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="325" cy="245" r="95" fill="none" stroke="#75D6E8" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <circle cx="325" cy="245" r="52" fill="#FF755F" fill-opacity="0.14" stroke="#FF755F" stroke-width="2"/>
+    <circle cx="325" cy="245" r="10" fill="#FF755F"/>
+    <line x1="150" y1="245" x2="500" y2="245" stroke="#F6F4EF" stroke-opacity="0.18"/>
+    <line x1="325" y1="80" x2="325" y2="410" stroke="#F6F4EF" stroke-opacity="0.18"/>
+
+    <text x="325" y="455" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="44" font-weight="900" text-anchor="middle" letter-spacing="5">THE FORMULA</text>
+    <text x="325" y="510" fill="#FF755F" font-family="Alexandria, sans-serif" font-size="34" font-weight="700" text-anchor="middle">التركيبة</text>
+    <text x="325" y="565" fill="#8C9BA9" font-family="Outfit, sans-serif" font-size="14" text-anchor="middle" letter-spacing="3">CURIOSITY · SCIENCE · HUMAN STORY</text>
+  </g>
+
+  <!-- Right Top Panel: Official Color System -->
+  <g transform="translate(785, 175)">
+    <rect width="715" height="295" rx="18" fill="#131D2D" stroke="#F6F4EF" stroke-opacity="0.12"/>
+    <text x="32" y="48" fill="#C8A56B" font-family="Outfit, sans-serif" font-size="14" font-weight="700" letter-spacing="3">OFFICIAL BROADCAST PALETTE</text>
+
+    <g transform="translate(32, 74)">
+      <rect x="0" y="0" width="96" height="145" rx="10" fill="#101B2B" stroke="#F6F4EF" stroke-opacity="0.25"/>
+      <text x="48" y="172" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Deep Navy</text>
+      <text x="48" y="190" fill="#8C9BA9" font-family="monospace" font-size="11" text-anchor="middle">#101B2B</text>
+
+      <rect x="111" y="0" width="96" height="145" rx="10" fill="#171C25" stroke="#F6F4EF" stroke-opacity="0.25"/>
+      <text x="159" y="172" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Charcoal</text>
+      <text x="159" y="190" fill="#8C9BA9" font-family="monospace" font-size="11" text-anchor="middle">#171C25</text>
+
+      <rect x="222" y="0" width="96" height="145" rx="10" fill="#F6F4EF"/>
+      <text x="270" y="172" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Warm White</text>
+      <text x="270" y="190" fill="#8C9BA9" font-family="monospace" font-size="11" text-anchor="middle">#F6F4EF</text>
+
+      <rect x="333" y="0" width="96" height="145" rx="10" fill="#FF755F"/>
+      <text x="381" y="172" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Coral</text>
+      <text x="381" y="190" fill="#8C9BA9" font-family="monospace" font-size="11" text-anchor="middle">#FF755F</text>
+
+      <rect x="444" y="0" width="96" height="145" rx="10" fill="#75D6E8"/>
+      <text x="492" y="172" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Sci Cyan</text>
+      <text x="492" y="190" fill="#8C9BA9" font-family="monospace" font-size="11" text-anchor="middle">#75D6E8</text>
+
+      <rect x="555" y="0" width="96" height="145" rx="10" fill="#8C9BA9"/>
+      <text x="603" y="172" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Muted Steel</text>
+      <text x="603" y="190" fill="#8C9BA9" font-family="monospace" font-size="11" text-anchor="middle">#8C9BA9</text>
+    </g>
+  </g>
+
+  <!-- Right Bottom Panel: Typography & On-Air Graphics Grammar -->
+  <g transform="translate(785, 495)">
+    <rect width="715" height="300" rx="18" fill="#131D2D" stroke="#F6F4EF" stroke-opacity="0.12"/>
+    <text x="32" y="48" fill="#75D6E8" font-family="Outfit, sans-serif" font-size="14" font-weight="700" letter-spacing="3">BILINGUAL TYPOGRAPHY &amp; ON-AIR GRAPHIC GRAMMAR</text>
+
+    <g transform="translate(32, 82)">
+      <rect width="315" height="185" rx="12" fill="#0B1320" stroke="#C8A56B" stroke-opacity="0.35"/>
+      <text x="20" y="34" fill="#FF755F" font-family="Outfit, sans-serif" font-size="12" font-weight="700">ARABIC BROADCAST SYSTEM</text>
+      <text x="20" y="88" fill="#F6F4EF" font-family="Cairo, sans-serif" font-size="30" font-weight="800">التركيبة</text>
+      <text x="20" y="125" fill="#CBD4DF" font-family="IBM Plex Sans Arabic, sans-serif" font-size="15">Cairo + IBM Plex Sans Arabic</text>
+      <text x="20" y="156" fill="#8C9BA9" font-family="Outfit, sans-serif" font-size="12">Clean RTL hierarchy · Unclipped diacritics</text>
+    </g>
+
+    <g transform="translate(368, 82)">
+      <rect width="315" height="185" rx="12" fill="#0B1320" stroke="#75D6E8" stroke-opacity="0.35"/>
+      <text x="20" y="34" fill="#75D6E8" font-family="Outfit, sans-serif" font-size="12" font-weight="700">ENGLISH EDITORIAL SYSTEM</text>
+      <text x="20" y="88" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="30" font-weight="800">Aa Bb 01</text>
+      <text x="20" y="125" fill="#CBD4DF" font-family="Plus Jakarta Sans, sans-serif" font-size="15">Outfit + Plus Jakarta Sans</text>
+      <text x="20" y="156" fill="#8C9BA9" font-family="Outfit, sans-serif" font-size="12">Lower-thirds · Data callouts · Documentary cards</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Episode 10 The Stomach Illustrative Scientific Key Visual">
+  <defs>
+    <linearGradient id="e10bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09121F"/>
+      <stop offset="55%" stop-color="#101B2B"/>
+      <stop offset="100%" stop-color="#191622"/>
+    </linearGradient>
+    <radialGradient id="organGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF755F" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#75D6E8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#101B2B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassDigest" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF755F" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#C8A56B" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#75D6E8" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#e10bg)"/>
+  <circle cx="800" cy="450" r="390" fill="url(#organGlow)"/>
+  <!-- Architectural Anatomical Grid Rings -->
+  <circle cx="800" cy="450" r="315" fill="none" stroke="#75D6E8" stroke-opacity="0.2" stroke-width="1.5"/>
+  <circle cx="800" cy="450" r="240" fill="none" stroke="#FF755F" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="10 8"/>
+  <!-- Illustrative Translucent Glass-Style Digestive Journey Curve -->
+  <path d="M 760 110 C 760 210, 760 250, 720 295 C 610 330, 560 470, 650 565 C 735 655, 895 620, 940 535 C 975 468, 935 390, 860 390 C 805 390, 790 340, 810 265 L 810 110" fill="url(#glassDigest)" stroke="#F6F4EF" stroke-opacity="0.55" stroke-width="2.5"/>
+  <!-- Illustrative Microbiome Luminous Nodes -->
+  <g fill="#75D6E8">
+    <circle cx="700" cy="450" r="10" opacity="0.9"/>
+    <circle cx="765" cy="520" r="14" opacity="0.75"/>
+    <circle cx="845" cy="485" r="9" opacity="0.85"/>
+    <circle cx="660" cy="395" r="7" opacity="0.65"/>
+    <circle cx="890" cy="540" r="11" opacity="0.7"/>
+  </g>
+  <g fill="#FF755F">
+    <circle cx="735" cy="410" r="8" opacity="0.85"/>
+    <circle cx="815" cy="555" r="12" opacity="0.8"/>
+    <circle cx="685" cy="525" r="7" opacity="0.7"/>
+  </g>
+  <!-- Flowing Micro-Journey Orbitals -->
+  <path d="M 320 450 Q 560 340 800 450 T 1280 450" fill="none" stroke="#75D6E8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <rect x="44" y="44" width="1512" height="812" rx="16" fill="none" stroke="#F6F4EF" stroke-opacity="0.1"/>
+</svg>

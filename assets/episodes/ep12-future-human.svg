@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Episode 12 The Future Human Cinematic Key Visual">
+  <defs>
+    <linearGradient id="e12bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07101C"/>
+      <stop offset="50%" stop-color="#101B2B"/>
+      <stop offset="100%" stop-color="#14283D"/>
+    </linearGradient>
+    <radialGradient id="futCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#75D6E8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#75D6E8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#e12bg)"/>
+  <circle cx="800" cy="450" r="380" fill="url(#futCyan)"/>
+  <!-- Illustrative Double Helix + Precision Geometric Medical Optics -->
+  <g fill="none" stroke-width="2.5">
+    <path d="M 260 330 Q 440 180 620 450 T 980 450 T 1340 330" stroke="#75D6E8"/>
+    <path d="M 260 570 Q 440 720 620 450 T 980 450 T 1340 570" stroke="#FF755F"/>
+  </g>
+  <!-- Cross Rungs -->
+  <g stroke="#C8A56B" stroke-opacity="0.55" stroke-width="1.5">
+    <line x1="360" y1="280" x2="360" y2="620"/>
+    <line x1="460" y1="290" x2="460" y2="610"/>
+    <line x1="720" y1="335" x2="720" y2="565"/>
+    <line x1="800" y1="310" x2="800" y2="590"/>
+    <line x1="880" y1="335" x2="880" y2="565"/>
+    <line x1="1140" y1="290" x2="1140" y2="610"/>
+    <line x1="1240" y1="280" x2="1240" y2="620"/>
+  </g>
+  <!-- Central Human-Machine Precision Lens -->
+  <circle cx="800" cy="450" r="175" fill="#0B1320" fill-opacity="0.55" stroke="#75D6E8" stroke-width="2"/>
+  <circle cx="800" cy="450" r="125" fill="none" stroke="#C8A56B" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="10 6"/>
+  <circle cx="800" cy="450" r="56" fill="#75D6E8" fill-opacity="0.16" stroke="#F6F4EF" stroke-opacity="0.7" stroke-width="1.5"/>
+  <circle cx="800" cy="450" r="10" fill="#FF755F"/>
+  <rect x="44" y="44" width="1512" height="812" rx="16" fill="none" stroke="#F6F4EF" stroke-opacity="0.1"/>
+</svg>

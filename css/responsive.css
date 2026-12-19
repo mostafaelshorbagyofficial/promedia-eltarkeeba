@@ -1,0 +1,192 @@
+/* ==========================================================================
+   THE FORMULA | التركيبة — Responsive & iOS Safari Support
+   Tested targets: 375x812, 390x844, 430x932, 768x1024, 1366x768, 1920x1080
+   ========================================================================== */
+
+@media (max-width: 1440px) {
+  .section-dots {
+    display: none;
+  }
+}
+
+@media (max-width: 1180px) {
+  .formula-equation {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .episodes-index-bar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .episode-details-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .split-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .col-7, .col-6, .col-5, .col-4, .col-8 {
+    grid-column: span 1;
+  }
+
+  .presenter-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .presenter-portrait-main {
+    max-width: 440px;
+    margin-inline: auto;
+    width: 100%;
+  }
+
+  .studio-zone-stage {
+    grid-template-columns: 1fr;
+  }
+
+  .episode-spotlight-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .episode-spotlight-media {
+    min-height: 250px;
+  }
+
+  .episodes-index-bar {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .episode-details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 62px;
+  }
+
+  .desktop-only {
+    display: none !important;
+  }
+
+  .mobile-only {
+    display: inline-flex;
+  }
+
+  .nav-subtitle {
+    display: none;
+  }
+
+  .nav-counter {
+    padding: 0.28rem 0.55rem;
+    font-size: 0.74rem;
+  }
+
+  .nav-btn {
+    height: 36px;
+    padding: 0 0.65rem;
+    font-size: 0.78rem;
+  }
+
+  .nav-btn-icon {
+    width: 36px;
+    padding: 0;
+  }
+
+  .formula-equation {
+    grid-template-columns: 1fr;
+  }
+
+  .presenter-metrics-row {
+    grid-template-columns: 1fr;
+  }
+
+  .presenter-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-hero-banner {
+    aspect-ratio: 16 / 10;
+  }
+
+  .episodes-index-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .episode-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .episodes-atlas-grid,
+  .studio-boards-grid,
+  .cards-grid-3,
+  .cards-grid-2,
+  .segments-grid,
+  .timeline-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .top-nav-inner {
+    padding-inline: 0.75rem;
+    gap: 0.45rem;
+  }
+
+  .nav-logo-pill {
+    width: 34px;
+    height: 34px;
+  }
+
+  .nav-title {
+    font-size: 0.82rem;
+  }
+
+  .nav-counter {
+    padding: 0.24rem 0.48rem;
+    font-size: 0.7rem;
+  }
+
+  .hero-logo-card img {
+    height: 38px;
+  }
+
+  .hero-pitch-route {
+    font-size: 0.76rem;
+    padding: 0.45rem 0.85rem;
+  }
+
+  .presenter-thumbs {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-tabs {
+    gap: 0.45rem;
+  }
+
+  .studio-tab-btn {
+    padding: 0.55rem 0.9rem;
+    font-size: 0.8rem;
+  }
+
+  .statement-card {
+    padding: 1.5rem 1.2rem;
+  }
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Episode 11 Fear Cinematic Key Visual">
+  <defs>
+    <radialGradient id="e11bg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#1E293D"/>
+      <stop offset="55%" stop-color="#0E1726"/>
+      <stop offset="100%" stop-color="#060A12"/>
+    </radialGradient>
+    <radialGradient id="amygdala" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF755F" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#FF755F" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF755F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#e11bg)"/>
+  <!-- Chiaroscuro Concentric Heartbeat / Adrenaline Pulses -->
+  <circle cx="800" cy="450" r="360" fill="none" stroke="#FF755F" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="800" cy="450" r="275" fill="none" stroke="#FF755F" stroke-opacity="0.28" stroke-width="2"/>
+  <circle cx="800" cy="450" r="190" fill="none" stroke="#75D6E8" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <circle cx="800" cy="450" r="120" fill="url(#amygdala)"/>
+  <!-- Illustrative Nervous System / Heart-Rate Signal Line -->
+  <path d="M 120 450 L 520 450 L 575 450 L 620 340 L 670 570 L 725 270 L 780 610 L 835 370 L 885 480 L 940 450 L 1480 450" fill="none" stroke="#FF755F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 120 450 L 520 450 L 575 450 L 620 340 L 670 570 L 725 270 L 780 610 L 835 370 L 885 480 L 940 450 L 1480 450" fill="none" stroke="#F6F4EF" stroke-width="1.2" opacity="0.6"/>
+  <!-- Neural Pathways -->
+  <g stroke="#75D6E8" stroke-opacity="0.4" stroke-width="1.5" fill="none">
+    <path d="M 800 450 Q 620 260 410 220"/>
+    <path d="M 800 450 Q 980 260 1190 220"/>
+    <path d="M 800 450 Q 620 640 410 680"/>
+    <path d="M 800 450 Q 980 640 1190 680"/>
+  </g>
+  <circle cx="800" cy="450" r="18" fill="#FF755F"/>
+  <rect x="44" y="44" width="1512" height="812" rx="16" fill="none" stroke="#F6F4EF" stroke-opacity="0.1"/>
+</svg>

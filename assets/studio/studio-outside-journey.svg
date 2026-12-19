@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Zone E The Outside Journey Field Filming Environments Concept">
+  <defs>
+    <linearGradient id="ojBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A111B"/>
+      <stop offset="100%" stop-color="#141F30"/>
+    </linearGradient>
+    <linearGradient id="panel1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D1D14"/>
+      <stop offset="100%" stop-color="#111722"/>
+    </linearGradient>
+    <linearGradient id="panel2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#292018"/>
+      <stop offset="100%" stop-color="#121A27"/>
+    </linearGradient>
+    <linearGradient id="panel3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12273B"/>
+      <stop offset="100%" stop-color="#0D1522"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#ojBg)"/>
+  <rect x="48" y="48" width="1504" height="804" rx="18" fill="none" stroke="#C8A56B" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <text x="100" y="112" fill="#FF755F" font-family="Outfit, sans-serif" font-size="16" font-weight="700" letter-spacing="4">ZONE E · THE OUTSIDE JOURNEY — FIELD PRODUCTION ENVIRONMENTS</text>
+  <text x="1500" y="112" fill="#75D6E8" font-family="Outfit, sans-serif" font-size="15" text-anchor="end" letter-spacing="2">ON-LOCATION DOCUMENTARY CINEMATOGRAPHY</text>
+  <line x1="100" y1="130" x2="1500" y2="130" stroke="#F6F4EF" stroke-opacity="0.12"/>
+
+  <!-- 3 Cinematic Field Location Frames -->
+  <g transform="translate(100, 170)">
+    <!-- Frame 1: Coffee Roasteries & Food Production -->
+    <rect width="440" height="620" rx="16" fill="url(#panel1)" stroke="#C8A56B" stroke-opacity="0.45"/>
+    <circle cx="220" cy="240" r="110" fill="none" stroke="#FF755F" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="220" cy="240" r="68" fill="#FF755F" fill-opacity="0.16" stroke="#C8A56B" stroke-width="2"/>
+    <text x="220" y="250" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="38" font-weight="800" text-anchor="middle">01</text>
+    <text x="36" y="425" fill="#FF755F" font-family="Outfit, sans-serif" font-size="13" font-weight="700" letter-spacing="2">CRAFT &amp; ORIGIN</text>
+    <text x="36" y="465" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="24" font-weight="800">Roasteries &amp; Food</text>
+    <text x="36" y="495" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="24" font-weight="800">Production Facilities</text>
+    <text x="36" y="545" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="14">Tracing raw beans, sugar refining, and</text>
+    <text x="36" y="570" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="14">everyday culinary supply chains.</text>
+
+    <!-- Frame 2: Perfume Workshops & Retail Markets -->
+    <g transform="translate(480, 0)">
+      <rect width="440" height="620" rx="16" fill="url(#panel2)" stroke="#C8A56B" stroke-opacity="0.45"/>
+      <circle cx="220" cy="240" r="110" fill="none" stroke="#C8A56B" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="8 6"/>
+      <circle cx="220" cy="240" r="68" fill="#C8A56B" fill-opacity="0.16" stroke="#F6F4EF" stroke-opacity="0.5" stroke-width="2"/>
+      <text x="220" y="250" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="38" font-weight="800" text-anchor="middle">02</text>
+      <text x="36" y="425" fill="#C8A56B" font-family="Outfit, sans-serif" font-size="13" font-weight="700" letter-spacing="2">ATELIER &amp; CULTURE</text>
+      <text x="36" y="465" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="24" font-weight="800">Perfume Workshops,</text>
+      <text x="36" y="495" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="24" font-weight="800">Retail &amp; Heritage Sites</text>
+      <text x="36" y="545" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="14">Exploring botanical ateliers, supermarket</text>
+      <text x="36" y="570" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="14">shelves, and historic cultural landmarks.</text>
+    </g>
+
+    <!-- Frame 3: Scientific & Cosmetic Laboratories -->
+    <g transform="translate(960, 0)">
+      <rect width="440" height="620" rx="16" fill="url(#panel3)" stroke="#75D6E8" stroke-opacity="0.5"/>
+      <circle cx="220" cy="240" r="110" fill="none" stroke="#75D6E8" stroke-opacity="0.55" stroke-width="2"/>
+      <circle cx="220" cy="240" r="68" fill="#75D6E8" fill-opacity="0.16" stroke="#75D6E8" stroke-width="2"/>
+      <text x="220" y="250" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="38" font-weight="800" text-anchor="middle">03</text>
+      <text x="36" y="425" fill="#75D6E8" font-family="Outfit, sans-serif" font-size="13" font-weight="700" letter-spacing="2">SCIENCE &amp; FORMULATION</text>
+      <text x="36" y="465" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="24" font-weight="800">Scientific &amp; Beauty</text>
+      <text x="36" y="495" fill="#F6F4EF" font-family="Outfit, sans-serif" font-size="24" font-weight="800">Research Labs</text>
+      <text x="36" y="545" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="14">Safe, specialist-reviewed demonstrations</text>
+      <text x="36" y="570" fill="#CBD4DF" font-family="Outfit, sans-serif" font-size="14">and formulation testing on location.</text>
+    </g>
+  </g>
+</svg>

@@ -195,8 +195,8 @@ a {
 }
 
 .nav-logo-pill {
-  width: 40px;
-  height: 40px;
+  width: 48px;
+  height: 48px;
   border-radius: 8px;
   overflow: hidden;
   background: #ffffff;
@@ -760,16 +760,18 @@ html[dir="rtl"] .section-title {
 .hero-logo-card {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.9rem;
-  padding: 0.65rem 1.15rem;
+  padding: 0.85rem 1.55rem;
+  min-height: 108px;
   border-radius: var(--radius-md);
   background: rgba(246, 244, 239, 0.96);
   color: var(--bg-obsidian);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
 }
 
 .hero-logo-card img {
-  height: 46px;
+  height: 82px;
   width: auto;
   object-fit: contain;
 }
@@ -1765,13 +1767,18 @@ html[dir="rtl"] .hero-main-title {
 
 .statement-logo {
   background: #ffffff;
-  padding: 0.5rem 0.9rem;
-  border-radius: var(--radius-sm);
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 86px;
 }
 
 .statement-logo img {
-  height: 44px;
+  height: 68px;
   width: auto;
+  object-fit: contain;
 }
 
 .statement-body p {
@@ -1827,15 +1834,19 @@ html[dir="rtl"] .hero-main-title {
 
 .closing-logo {
   display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: #ffffff;
-  padding: 0.7rem 1.3rem;
+  padding: 0.9rem 1.65rem;
+  min-height: 110px;
   border-radius: var(--radius-md);
   margin-bottom: 2rem;
 }
 
 .closing-logo img {
-  height: 54px;
+  height: 84px;
   width: auto;
+  object-fit: contain;
 }
 
 .closing-title {
@@ -1965,28 +1976,30 @@ html[dir="rtl"] .hero-main-title {
    AL JAZEERA 360 CO-BRANDING LOGO LOCKUP ENHANCEMENTS
    ========================================================================== */
 .hero-logo-aj360 {
-  background: rgba(16, 27, 43, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  padding: 0.45rem 0.9rem;
+  background: rgba(16, 27, 43, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 0.8rem 1.55rem;
+  min-height: 108px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
 .hero-logo-aj360 img {
-  height: 44px;
+  height: 86px;
   width: auto;
   object-fit: contain;
 }
 
 .statement-logo-aj360 {
-  background: rgba(16, 27, 43, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  padding: 0.4rem 0.85rem;
+  background: rgba(16, 27, 43, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 0.65rem 1.25rem;
+  min-height: 86px;
 }
 
 .statement-logo-aj360 img {
-  height: 42px;
+  height: 70px;
   width: auto;
   object-fit: contain;
 }
@@ -1995,8 +2008,8 @@ html[dir="rtl"] .hero-main-title {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem;
-  margin-bottom: 1.5rem;
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
   flex-wrap: wrap;
 }
 
@@ -2006,18 +2019,44 @@ html[dir="rtl"] .hero-main-title {
 
 .closing-logo-divider {
   width: 1px;
-  height: 44px;
-  background: rgba(255, 255, 255, 0.22);
+  height: 68px;
+  background: rgba(255, 255, 255, 0.24);
 }
 
 .closing-logo-aj360 {
-  background: rgba(16, 27, 43, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  padding: 0.55rem 1.1rem;
+  background: rgba(16, 27, 43, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 0.85rem 1.65rem;
+  min-height: 110px;
 }
 
 .closing-logo-aj360 img {
-  height: 48px;
+  height: 88px;
   width: auto;
   object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .hero-logo-card,
+  .hero-logo-aj360,
+  .closing-logo,
+  .closing-logo-aj360 {
+    min-height: 82px;
+    padding: 0.6rem 1.1rem;
+  }
+  .hero-logo-card img,
+  .hero-logo-aj360 img,
+  .closing-logo img,
+  .closing-logo-aj360 img {
+    height: 60px;
+  }
+  .statement-logo,
+  .statement-logo-aj360 {
+    min-height: 68px;
+    padding: 0.5rem 0.9rem;
+  }
+  .statement-logo img,
+  .statement-logo-aj360 img {
+    height: 52px;
+  }
 }

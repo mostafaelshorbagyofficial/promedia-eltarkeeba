@@ -112,28 +112,28 @@ window.FORMULA_DATA = {
     {
       id: "zone-d",
       code: { ar: "المنطقة د", en: "ZONE D" },
-      title: { ar: "مساحة الحوار مع المتخصصين", en: "Specialist Dialogue Lounge" },
+      title: { ar: "ركن الخلاصة المباشرة", en: "The Verdict & Direct-to-Camera Corner" },
       image: "assets/studio/studio-confrontation-space.jpg",
       caption: {
-        ar: "مساحة الحوار — فضاء عصري مريح للقاء الأطباء والخبراء ومناقشة الحقيقة الطبية بهدوء",
-        en: "Specialist Dialogue Lounge — A relaxed, modern space for expert medical conversations and myth-checking"
+        ar: "ركن الخلاصة المباشرة — فضاء بصري هادئ يقدّم فيه المقدم الحكم العلمي وتفنيد الشائعات وجهاً لوجه مع المشاهد",
+        en: "The Verdict Corner — An intimate, focused space where the host delivers the medical verdict and myth-busting directly to camera"
       },
       desc: {
-        ar: "ركن حواري أنيق وهادئ لاستضافة الأطباء والمتخصصين عند الحاجة، لمناقشة الاكتشافات الطبية وتفنيد الشائعات الصحية بأسلوب قريب من جمهور الشباب بعيداً عن الجمود الأكاديمي.",
-        en: "An inviting, contemporary lounge for hosting physicians and specialists when needed—unpacking medical truths and myth-busting in an engaging conversational tone."
+        ar: "ركن بصري أنيق وهادئ مخصص لوقفة المقدم المباشرة أمام الكاميرا دون ضيوف، لتقديم الخلاصة العلمية وتفنيد الشائعات الصحية بأسلوب قريب ومباشر يخاطب جمهور الشباب بعيداً عن الجمود الأكاديمي.",
+        en: "A focused, contemporary solo-host space where Dr. Ahmed speaks directly to the viewer—delivering verified medical takeaways and myth-busting with clarity and zero studio guests."
       },
       features: {
         ar: [
-          "مقاعد عصرية دافئة تخلق أجواء حوار عفوي ومباشر",
+          "جلسة بصرية دافئة تخلق تواصلاً عفوياً ومباشراً بين المقدم والمشاهد",
           "إضاءة سينمائية ناعمة تبرز المصداقية والدفء الإنساني",
           "خلفية بصرية غنية بالعينات العلمية والإضاءة الرقمية الهادئة",
-          "تصميم مرن يناسب المقابلات القصيرة والحوارات المعمّقة"
+          "تكوين مرن مثالي للخلاصات الختامية والمقاطع القصيرة (Reels)"
         ],
         en: [
-          "Modern sculptural seating encouraging candid, authentic dialogue",
+          "Warm architectural framing creating direct, eye-level host-to-viewer connection",
           "Soft documentary portrait lighting balancing warmth and authority",
           "Curated scientific shelves and calm ambient cyan cove lighting",
-          "Flexible layout suited to crisp expert soundbites and deeper exchanges"
+          "Clean solo-host composition ideal for final verdicts and vertical Reels"
         ]
       }
     },
@@ -201,8 +201,8 @@ window.FORMULA_DATA = {
     {
       num: "06",
       image: "assets/studio/studio-confrontation-space.jpg",
-      title: { ar: "مساحة الحوار مع المتخصصين", en: "Specialist Dialogue Lounge" },
-      desc: { ar: "مساحة حوارية عصرية دافئة لاستضافة الأطباء والخبراء.", en: "Contemporary conversational lounge for expert medical and scientific guests." }
+      title: { ar: "ركن الخلاصة المباشرة", en: "The Verdict & Reflection Corner" },
+      desc: { ar: "مساحة بصرية دافئة لوقفة المقدم المباشرة وتقديم الخلاصة العلمية دون ضيوف.", en: "Warm solo-host reflection corner for delivering the final medical verdict directly to camera." }
     },
     {
       num: "07",
@@ -269,8 +269,8 @@ window.FORMULA_DATA = {
         en: "The top three over-the-counter pills young people take casually—and a startling look at what happens silently inside the liver and stomach."
       },
       location: {
-        ar: "طاولة فكّ التركيبة الطبية، صيدلية حديثة، ومساحة الحوار مع طبيب متخصص.",
-        en: "Medical Formula Breakdown Table, modern pharmacy, and Specialist Dialogue Lounge."
+        ar: "طاولة فكّ التركيبة الطبية، صيدلية حديثة، وركن الخلاصة الطبية المباشرة.",
+        en: "Medical Formula Breakdown Table, modern pharmacy, and the Direct-to-Camera Verdict Corner."
       },
       journey: {
         ar: "الفرق العلمي بين الباراسيتامول ومضادات الالتهاب، ومخاطر تكرار المادة الفعالة بأسماء تجارية مختلفة، وقواعد الاستخدام الآمن.",
@@ -329,8 +329,8 @@ window.FORMULA_DATA = {
         en: "Why millions take Vitamin D, zinc, and multivitamins without testing—and when too much backfires."
       },
       location: {
-        ar: "طاولة فكّ التركيبة، متجر مكملات، ومساحة الحوار مع استشاري تغذية ومناعة.",
-        en: "Formula Breakdown Table, wellness retail aisle, and Specialist Dialogue Lounge."
+        ar: "طاولة فكّ التركيبة، متجر مكملات، وركن الخلاصة الطبية المباشرة.",
+        en: "Formula Breakdown Table, wellness retail aisle, and the Direct-to-Camera Verdict Corner."
       },
       journey: {
         ar: "تفكيك أشهر المكملات الغذائية، الفرق بين الذائب في الماء والذائب في الدهون، ومتى يكون المكمل ضرورة طبية حقيقية.",
@@ -389,8 +389,8 @@ window.FORMULA_DATA = {
         en: "Everyday questions about acidity and bloating launch an illuminating voyage inside the digestive tract."
       },
       location: {
-        ar: "طاولة فكّ التركيبة، جدار «داخل الجسم»، ومساحة الحوار مع استشاري جهاز هضمي.",
-        en: "Formula Breakdown Table, 3D Story Wall, and Specialist Dialogue Lounge."
+        ar: "طاولة فكّ التركيبة، جدار «داخل الجسم»، وركن الخلاصة الطبية المباشرة.",
+        en: "Formula Breakdown Table, 3D Story Wall, and the Direct-to-Camera Verdict Corner."
       },
       journey: {
         ar: "تتبع الطعام والإنزيمات، كشف دور الميكروبيوم في المناعة والحالة النفسية، وتصحيح خرافات وصفات «تنظيف القولون».",
@@ -419,8 +419,8 @@ window.FORMULA_DATA = {
         en: "An accelerating heartbeat reveals how a single anxious thought triggers a full-body physiological cascade in one second."
       },
       location: {
-        ar: "مشاهد شبابية يومية، جدار «داخل الجسم»، ومساحة الحوار مع متخصص صحة نفسية.",
-        en: "Everyday urban youth scenes, 3D Story Wall, and Specialist Dialogue Lounge."
+        ar: "مشاهد شبابية يومية، جدار «داخل الجسم»، وركن الخلاصة الطبية المباشرة.",
+        en: "Everyday urban youth scenes, 3D Story Wall, and the Direct-to-Camera Verdict Corner."
       },
       journey: {
         ar: "الفرق الطبي بين الخوف الوقائي والقلق المزمن، وتأثير الكورتيزول المستمر على القلب والمناعة والتركيز، وطرق التهدئة المبنية على العلم.",
@@ -449,7 +449,7 @@ window.FORMULA_DATA = {
         en: "Two nearly identical bottles at wildly different prices—the Breakdown Table decodes the actual active ingredients behind the marketing."
       },
       location: {
-        ar: "طاولة فكّ التركيبة، مختبر مستحضرات عناية، ومساحة الحوار مع طبيب جلدية.",
+        ar: "طاولة فكّ التركيبة، مختبر مستحضرات عناية، وركن الخلاصة الطبية المباشرة.",
         en: "Formula Breakdown Table, cosmetic formulation lab, and dermatology specialist lounge."
       },
       journey: {
@@ -569,8 +569,8 @@ window.FORMULA_DATA = {
         en: "A glimpse into the near future: wearables tracking vital signals and AI tools assisting doctors in early detection."
       },
       location: {
-        ar: "مركز تقنيات طبية حديثة، جدار «داخل الجسم»، ومساحة الحوار الختامية.",
-        en: "Modern medical innovation hub, 3D Story Wall, and Season Finale Dialogue Lounge."
+        ar: "مركز تقنيات طبية حديثة، جدار «داخل الجسم»، وركن الخلاصة الختامية المباشرة.",
+        en: "Modern medical innovation hub, 3D Story Wall, and the Season Finale Verdict Corner."
       },
       journey: {
         ar: "الطب الشخصي الجيني، دور الذكاء الاصطناعي كمساعد لا كبديل عن الطبيب الإنسان، والأسئلة الأخلاقية حول خصوصية بياناتنا الصحية.",
@@ -676,7 +676,7 @@ window.FORMULA_DATA = {
         { num: "٠٣", dur: "الذروة المعرفية", title: "اكتشاف علمي أو طبي غير متوقع", body: "قلب الافتراضات الشائعة بمعلومة طبية أو علمية دقيقة تخلق لحظة دهشة حقيقية." },
         { num: "٠٤", dur: "الشرح البصري", title: "شرح بصري مبسط للمعلومات", body: "استخدام الرسوم ثلاثية الأبعاد والموشن جرافيك لتفسير العمليات الحيوية بوضوح وسلاسة." },
         { num: "٠٥", dur: "البعد الإنساني", title: "قصص وتجارب إنسانية", body: "ربط العلم بحكايات وتجارب واقعية قريبة من حياة الناس اليومية." },
-        { num: "٠٦", dur: "المرجعية", title: "لقاءات مع متخصصين عند الحاجة", body: "استضافة أطباء وخبراء لتعزيز الموثوقية وتعميق الإجابة دون إطالة مملة." },
+        { num: "٠٦", dur: "المرجعية", title: "التحقق العلمي والمرجعية الموثقة", body: "تقديم الدراسات المحكّمة والمراجع الطبية الموثقة بأسلوب بصري مباشر عبر المقدم دون ضيوف أو إطالة." },
         { num: "٠٧", dur: "الخلاصة", title: "نهاية تقدم خلاصة واضحة ومفيدة", body: "حكم نهائي عملي ومباشر يمنح المشاهد فائدة فورية قابلة للتطبيق والمشاركة." }
       ],
 
@@ -763,7 +763,7 @@ window.FORMULA_DATA = {
         "عدم إطلاق أي ادعاءات صحية غير مدعومة بدليل علمي موثق، وتوضيح أن رسوم «داخل الجسم» توضيحية لا تشخيصية.",
         "توظيف الخلفية الصيدلانية للمقدم في الشرح والتوعية المسؤولة مع الفصل الواضح بين الحقيقة العلمية والادعاء التجاري.",
         "استقلالية تحريرية كاملة تمنع تحويل أي حلقة أو مقطع رقمي إلى إعلان تجاري مقنّع.",
-        "توثيق دقيق للمراجع والمتخصصين المشاركين دون اختلاق أي شراكات أو أرقام غير موثقة."
+        "توثيق دقيق للمراجع والدراسات العلمية المعتمدة دون اختلاق أي شراكات أو أرقام غير موثقة."
       ],
 
       // Section 12: عن برو ميديا وهوية البرومو (استبدال الكاميرات والإنتاج التقني)
@@ -906,7 +906,7 @@ window.FORMULA_DATA = {
         { num: "03", dur: "Twist", title: "Unexpected Medical Discovery", body: "Flipping common assumptions with verified scientific or clinical insight." },
         { num: "04", dur: "Visuals", title: "Simplified Visual Explanation", body: "3D graphics and clean motion design making complex biology effortless to grasp." },
         { num: "05", dur: "Humanity", title: "Human Stories & Experiences", body: "Grounding science in real-life experiences youth viewers recognize immediately." },
-        { num: "06", dur: "Authority", title: "Specialist Insights When Needed", body: "Targeted conversations with physicians and experts that add depth without slowing the pace." },
+        { num: "06", dur: "Authority", title: "Verified Clinical Evidence", body: "Presenting peer-reviewed studies and medical references visually through the host—concise, credible, and free of studio interviews." },
         { num: "07", dur: "Takeaway", title: "Clear, Useful Ending", body: "A decisive, actionable final verdict viewers remember and share." }
       ],
 
@@ -993,7 +993,7 @@ window.FORMULA_DATA = {
         "No unsupported health claims; all 'Inside The Body' 3D graphics are explicitly educational, not diagnostic.",
         "Responsible application of the host's pharmacy expertise, separating verified science from marketing claims.",
         "Strict editorial independence—never disguising paid product promotion as investigative content.",
-        "Transparent attribution of sources and specialists with zero fabricated metrics or partnerships."
+        "Transparent attribution of peer-reviewed sources and clinical references with zero fabricated metrics or partnerships."
       ],
 
       // Section 12: About ProMedia & Promo

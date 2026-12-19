@@ -8,20 +8,19 @@ window.FORMULA_DATA = {
     { id: "sec-00", num: "00", ar: "الافتتاحية — الجزيرة 360", en: "Opening — Al Jazeera 360" },
     { id: "sec-01", num: "01", ar: "تطوير هوية البرنامج", en: "Program Identity Evolution" },
     { id: "sec-02", num: "02", ar: "التوجه التحريري — ٥ مسارات", en: "Editorial Direction — 5 Tracks" },
-    { id: "sec-03", num: "03", ar: "شخصية مقدّم البرنامج", en: "The Presenter" },
-    { id: "sec-04", num: "04", ar: "معمل التركيبة الرقمي الطبي", en: "Digital Medical Formula Lab" },
-    { id: "sec-05", num: "05", ar: "تطوير أسلوب الحكي الرقمي", en: "Digital Storytelling Arc" },
-    { id: "sec-06", num: "06", ar: "تطوير الفقرات الثابتة", en: "Updated Recurring Segments" },
-    { id: "sec-07", num: "07", ar: "الموسم الأول — ١٢ حلقة", en: "Season One — 12 Episodes" },
-    { id: "sec-08", num: "08", ar: "الرؤية الرقمية والبصرية", en: "Digital & Visual Direction" },
-    { id: "sec-09", num: "09", ar: "جمهور الشباب والجمهور المستهدف", en: "Youth & Target Audience" },
-    { id: "sec-10", num: "10", ar: "الامتداد الرقمي", en: "Digital Extension" },
-    { id: "sec-11", num: "11", ar: "المسؤولية التحريرية والطبية", en: "Medical & Editorial Standards" },
-    { id: "sec-12", num: "12", ar: "عن برو ميديا وهوية البرومو", en: "About ProMedia & Promo" },
-    { id: "sec-13", num: "13", ar: "لماذا التركيبة؟", en: "Why THE FORMULA?" },
-    { id: "sec-14", num: "14", ar: "لماذا منصة الجزيرة 360؟", en: "Why Al Jazeera 360?" },
-    { id: "sec-15", num: "15", ar: "كلمة برو ميديا الختامية", en: "ProMedia Closing Statement" },
-    { id: "sec-16", num: "16", ar: "الختام السينمائي", en: "Final Cinematic Closing" }
+    { id: "sec-04", num: "03", ar: "معمل التركيبة الرقمي الطبي", en: "Digital Medical Formula Lab" },
+    { id: "sec-05", num: "04", ar: "تطوير أسلوب الحكي الرقمي", en: "Digital Storytelling Arc" },
+    { id: "sec-06", num: "05", ar: "تطوير الفقرات الثابتة", en: "Updated Recurring Segments" },
+    { id: "sec-07", num: "06", ar: "الموسم الأول — ١٢ حلقة", en: "Season One — 12 Episodes" },
+    { id: "sec-08", num: "07", ar: "الرؤية الرقمية والبصرية", en: "Digital & Visual Direction" },
+    { id: "sec-09", num: "08", ar: "جمهور الشباب والجمهور المستهدف", en: "Youth & Target Audience" },
+    { id: "sec-10", num: "09", ar: "الامتداد الرقمي", en: "Digital Extension" },
+    { id: "sec-11", num: "10", ar: "المسؤولية التحريرية والطبية", en: "Medical & Editorial Standards" },
+    { id: "sec-12", num: "11", ar: "عن برو ميديا وهوية البرومو", en: "About ProMedia & Promo" },
+    { id: "sec-13", num: "12", ar: "لماذا التركيبة؟", en: "Why THE FORMULA?" },
+    { id: "sec-14", num: "13", ar: "لماذا منصة الجزيرة 360؟", en: "Why Al Jazeera 360?" },
+    { id: "sec-15", num: "14", ar: "كلمة برو ميديا الختامية", en: "ProMedia Closing Statement" },
+    { id: "sec-16", num: "15", ar: "الختام السينمائي", en: "Final Cinematic Closing" }
   ],
 
   studioZones: [
@@ -91,8 +90,8 @@ window.FORMULA_DATA = {
         en: "The Digital Case Desk — Launching every episode's rapid curiosity hook and central medical question"
       },
       desc: {
-        ar: "مساحة تقديم رقمية دافئة يفتتح منها د. أحمد الشافعي كل حلقة بسؤال سريع يثير فضول الشباب، محاطاً بملفات التحقيق الطبي وعينات المنتجات اليومية وشاشة تحليل مدمجة.",
-        en: "A warm, modern creator-grade desk where Dr. Ahmed El Shafei launches every episode's hook, surrounded by medical dossiers, product specimens, and integrated displays."
+        ar: "مساحة تقديم رقمية دافئة تُفتتح منها كل حلقة بسؤال سريع يثير فضول الشباب، محاطاً بملفات التحقيق الطبي وعينات المنتجات اليومية وشاشة تحليل مدمجة.",
+        en: "A warm, modern creator-grade desk where every episode's hook launches, surrounded by medical dossiers, product specimens, and integrated displays."
       },
       features: {
         ar: [
@@ -120,7 +119,7 @@ window.FORMULA_DATA = {
       },
       desc: {
         ar: "ركن بصري أنيق وهادئ مخصص لوقفة المقدم المباشرة أمام الكاميرا دون ضيوف، لتقديم الخلاصة العلمية وتفنيد الشائعات الصحية بأسلوب قريب ومباشر يخاطب جمهور الشباب بعيداً عن الجمود الأكاديمي.",
-        en: "A focused, contemporary solo-host space where Dr. Ahmed speaks directly to the viewer—delivering verified medical takeaways and myth-busting with clarity and zero studio guests."
+        en: "A focused, contemporary studio corner built for direct-to-camera delivery—presenting verified medical takeaways and myth-busting with clarity and zero studio guests."
       },
       features: {
         ar: [
@@ -261,7 +260,7 @@ window.FORMULA_DATA = {
       title: { ar: "المسكنات والأدوية اليومية", en: "Everyday Painkillers & OTC Meds" },
       question: { ar: "حبة مسكّن بريئة… متى تتحول من حل إلى خطر؟", en: "A Harmless Pill… When Does Relief Become a Risk?" },
       atmosphere: {
-        ar: "حلقة صيدلانية محورية توظف خلفية د. أحمد الشافعي في كشف المكونات الفعالة والتداخلات الدوائية.",
+        ar: "حلقة صيدلانية محورية تكشف المكونات الفعالة والتداخلات الدوائية الخفية وراء أشهر المسكنات اليومية.",
         en: "A flagship pharmacy-led investigation decoding active molecules, dosages, and everyday drug interactions."
       },
       opening: {
@@ -761,7 +760,7 @@ window.FORMULA_DATA = {
         "مراجعة كافة المعلومات الطبية والصيدلانية مسبقاً من قِبل متخصصين مؤهلين قبل النشر والبث.",
         "الامتناع التام عن تقديم تشخيصات طبية فردية أو وصفات علاجية شخصية للمشاهدين.",
         "عدم إطلاق أي ادعاءات صحية غير مدعومة بدليل علمي موثق، وتوضيح أن رسوم «داخل الجسم» توضيحية لا تشخيصية.",
-        "توظيف الخلفية الصيدلانية للمقدم في الشرح والتوعية المسؤولة مع الفصل الواضح بين الحقيقة العلمية والادعاء التجاري.",
+        "توظيف الشرح العلمي والصيدلاني المسؤول مع الفصل الواضح بين الحقيقة العلمية الموثقة والادعاء التجاري.",
         "استقلالية تحريرية كاملة تمنع تحويل أي حلقة أو مقطع رقمي إلى إعلان تجاري مقنّع.",
         "توثيق دقيق للمراجع والدراسات العلمية المعتمدة دون اختلاق أي شراكات أو أرقام غير موثقة."
       ],
@@ -772,7 +771,7 @@ window.FORMULA_DATA = {
       s12Lead: "برو ميديا (ProMedia — Media Production & Marketing) دار إنتاج وتسويق إعلامي متخصصة في ابتكار وتطوير الفورمات البصرية الرقمية والتلفزيونية التي تخاطب جمهور الشباب العربي بهوية سينمائية متكاملة.",
       s12Cards: [
         { title: "ابتكار الفورمات والهوية البصرية", body: "تحويل الأفكار المعرفية والطبية إلى عوالم بصرية متكاملة ذات بصمة فورية تميزها في فضاء الديجيتال المزدحم." },
-        { title: "البرومو التشويقي والهوية الرقمية لـ «التركيبة»", body: "إعداد برومو بصري خاطف يبرز د. أحمد الشافعي داخل معمل التركيبة الرقمي الطبي، مع لقطات 3D سريعة لفقرة «داخل الجسم» وسؤال مشوّق يشد جمهور الشباب في أقل من ٤٥ ثانية." },
+        { title: "البرومو التشويقي والهوية الرقمية لـ «التركيبة»", body: "إعداد برومو بصري خاطف يكشف عالم معمل التركيبة الرقمي الطبي، مع لقطات 3D سريعة لفقرة «داخل الجسم» وسؤال مشوّق يشد جمهور الشباب في أقل من ٤٥ ثانية." },
         { title: "سرد رقمي عابر للمنصات", body: "بناء منظومة محتوى متكاملة تبدأ من الحلقة الرئيسية وتعيش عبر Reels وShorts وTikTok بتناغم تحريري وبصري كامل." },
         { title: "التزام بالجودة والمصداقية", body: "الجمع بين الإبداع البصري الرفيع والانضباط التحريري لتقديم محتوى يليق بشاشة ومنصات الجزيرة 360." }
       ],
@@ -784,7 +783,7 @@ window.FORMULA_DATA = {
       s13Cards: [
         { title: "محور طبي يهم كل شاب يومياً", body: "أسئلة النوم والتركيز والمسكنات والمناعة والطاقة والبشرة هي الأكثر بحثاً وتفاعلاً لدى الشباب العربي." },
         { title: "لغة بصرية رقمية مبهرة", body: "ديكور معمل التركيبة الرقمي الطبي ورسوم «داخل الجسم» تمنح البرنامج هوية بصرية لا تشبه أي برنامج طبي تقليدي." },
-        { title: "مقدم صاحب حضور رقمي مثبت", body: "د. أحمد الشافعي يجمع بين الخلفية الصيدلانية الموثوقة والأسلوب القريب المحبوب لدى الملايين رقمياً." }
+        { title: "فورمات مرن جاهز للجزيرة 360", body: "قالب معرفي متكامل يعتمد على قوة الفكرة والمعالجة البصرية، ومفتوح لاختيار التقديم وفق رؤية منصة الجزيرة 360." }
       ],
 
       // Section 14: لماذا منصة الجزيرة 360؟
@@ -991,7 +990,7 @@ window.FORMULA_DATA = {
         "All medical and pharmaceutical content is reviewed in advance by qualified specialists prior to release.",
         "Zero individual medical diagnoses, personal prescriptions, or clinical directives offered on air.",
         "No unsupported health claims; all 'Inside The Body' 3D graphics are explicitly educational, not diagnostic.",
-        "Responsible application of the host's pharmacy expertise, separating verified science from marketing claims.",
+        "Responsible application of verified medical and pharmaceutical science, separating clinical evidence from marketing claims.",
         "Strict editorial independence—never disguising paid product promotion as investigative content.",
         "Transparent attribution of peer-reviewed sources and clinical references with zero fabricated metrics or partnerships."
       ],
@@ -1002,7 +1001,7 @@ window.FORMULA_DATA = {
       s12Lead: "ProMedia (Media Production & Marketing) is a creative production house specializing in original, visually distinctive digital and television formats engineered for Arab youth and modern networks.",
       s12Cards: [
         { title: "Original Format & Visual World-Building", body: "Turning complex medical and cultural topics into unmistakable visual universes built to stand out on digital feeds." },
-        { title: "THE FORMULA Signature Promo Concept", body: "A high-energy 45-second visual promo introducing Dr. Ahmed El Shafei inside the Digital Medical Lab, intercut with 3D 'Inside The Body' graphics and a gripping youth hook." },
+        { title: "THE FORMULA Signature Promo Concept", body: "A high-energy 45-second visual promo showcasing the Digital Medical Lab, intercut with 3D 'Inside The Body' graphics and a gripping youth hook." },
         { title: "Cross-Platform Digital Architecture", body: "Crafting unified storytelling systems spanning flagship episodes, Reels, Shorts, and TikTok with cohesive art direction." },
         { title: "Editorial & Visual Excellence", body: "Balancing cinematic craft with disciplined verification to meet the standards of Al Jazeera 360." }
       ],
@@ -1014,7 +1013,7 @@ window.FORMULA_DATA = {
       s13Cards: [
         { title: "High-Demand Medical Topics", body: "Sleep, focus, painkillers, immunity, gut health, and skincare rank among the highest-engagement topics for Arab youth." },
         { title: "Unmistakable Digital Visual Identity", body: "The Digital Medical Lab and 3D 'Inside The Body' visuals break completely from traditional clinical TV." },
-        { title: "Proven Digital Presenter", body: "Dr. Ahmed El Shafei unites trusted pharmacy knowledge with an authentic connection to millions of online viewers." }
+        { title: "Talent-Agnostic Format Ready for Al Jazeera 360", body: "A self-sustaining format driven by editorial architecture and 3D visual storytelling—fully open to Al Jazeera 360's preferred presenting talent." }
       ],
 
       // Section 14
